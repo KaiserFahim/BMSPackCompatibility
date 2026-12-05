@@ -1,0 +1,50 @@
+{
+  "name": "BMSPackCompatibility",
+  "repo": "BMSPackCompatibility",
+  "version": "1.2.1",
+  "live": true,
+  "artifact": "artifacts/BMSPackCompatibility-1.0.0.jar",
+  "sha256": "f471f16c26cedf72e0aad54e28b56c324c081024f636bb06f146751b7a6ef1e0",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/pack/BMSPackCompatibility",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\BMSPackCompatibility.java",
+      "sha256": "eeebc5af1ef5b1e757e62165370ded7b4525e9c43d36c042c444ac57e0b67ff4",
+      "alternatives": []
+    },
+    {
+      "class": "bms/pack/PackOptimizer",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\PackOptimizer.java",
+      "sha256": "58ba44262ea2bffba0e2c78df173c43762154f16a3bc1827474757412fef2cd5",
+      "alternatives": []
+    },
+    {
+      "class": "bms/pack/PackSquashPipeline",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\PackSquashPipeline.java",
+      "sha256": "ce8f32d2a37206fba5a6822713825867e793e1b6ec4fe3f917a2882956feca55",
+      "alternatives": []
+    },
+    {
+      "class": "bms/pack/RawPng",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\RawPng.java",
+      "sha256": "ba8f571a8ea6928767d33429d0d91313f7373143a504c96eeb2f3e04d9005848",
+      "alternatives": []
+    },
+    {
+      "class": "bms/pack/ShaderZipRestore",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\ShaderZipRestore.java",
+      "sha256": "0da4c82a72f5e1d7dea08c25e4e94adee20edb18a33e5aa2dd821567d7c268e0",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\armor-appearance-20261127\\compat.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fisherman_access_20261126\\BMSPackCompatibility-1.0.0.jar",
+    "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-09\\can-you-access-this-api-key\\work\\BMSPackCompatibility-inspect.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\itemsadder5_20261104\\fix\\BMSPackCompatibility-packsquash.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

@@ -1,0 +1,13 @@
+name: BMSPackCompatibility
+version: 1.2.1
+main: bms.pack.BMSPackCompatibility
+api-version: '1.21'
+depend: [ItemsAdder]
+softdepend: [ModelEngine, MythicHUD]
+commands:
+  bmspack:
+    description: BMS pack build optimization status
+    permission: bms.pack.admin
+permissions:
+  bms.pack.admin:
+    default: op
